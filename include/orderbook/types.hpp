@@ -13,9 +13,9 @@ MARKET,
 LIMIT
 };
 struct Order {
-Price price;
 OrderId id;
-Quantity quantity;
 Side side;
 OrderType ordertype;
+Price price;
+Quantity quantity;
 };

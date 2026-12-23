@@ -1,5 +1,4 @@
 #pragma once
-
 #include<map>
 #include<functional>
 #include<unordered_map>
@@ -13,11 +12,13 @@ class OrderBook{
     void print()const;
 
     private:
+    void rest(const Order& o);
     
     struct Locator{
     Side side;
     Price price;
     std::list<Order>::iterator it;  
+  
 };
     std::map<Price,std::list<Order>,std::greater<Price>>bids;
     std::map<Price,std::list<Order>>asks;
